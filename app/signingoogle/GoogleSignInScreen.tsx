@@ -11,7 +11,7 @@ import {
 } from "react-native";
 
 const GOOGLE_CLIENT_ID =
-  "181959817320-2snt33nn58glqa2q5tvu9aed809telsi.apps.googleusercontent.com";
+  "x.apps.googleusercontent.com";
 
 const discovery = {
   authorizationEndpoint: "https://accounts.google.com/o/oauth2/v2/auth",
